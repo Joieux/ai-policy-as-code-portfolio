@@ -35,7 +35,7 @@ Illustrative framework mapping: [NIST AI RMF 1.0](https://doi.org/10.6028/NIST.A
 
 ## Scope and limitations
 
-This reference implementation uses synthetic data for demonstration and testing. Development was AI-assisted. It is not a production deployment, audit opinion, or certification.
+This reference implementation uses synthetic data for demonstration and testing. It is not a production deployment, audit opinion, or certification.
 
 ## Related projects
 
