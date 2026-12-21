@@ -1,0 +1,9 @@
+{
+  "system_id": "support-helper",
+  "environment": "production",
+  "risk": "high",
+  "human_review": true,
+  "eval_passed": true,
+  "evidence_id": "EVAL-2027-102",
+  "monitoring_enabled": true
+}

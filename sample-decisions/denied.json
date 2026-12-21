@@ -1,0 +1,18 @@
+{
+  "allow": false,
+  "denials": [
+    {
+      "id": "APP-01",
+      "reason": "High-risk releases require human review."
+    },
+    {
+      "id": "EVAL-01",
+      "reason": "Passing evaluation with an evidence reference is required."
+    },
+    {
+      "id": "MON-01",
+      "reason": "Monitoring must be enabled or have a valid low-risk exception."
+    }
+  ],
+  "waived_controls": []
+}

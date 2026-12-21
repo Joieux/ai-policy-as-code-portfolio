@@ -1,0 +1,23 @@
+name: Portfolio checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  assurance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: open-policy-agent/setup-opa@b2b258e089860efaadaaf71bf6e3aecb4a3eeff1 # v2.4.0
+        with:
+          version: 1.4.2
+      - name: Test policy and positive release
+        run: |
+          opa test policy/*.rego -v
+          python3 policy/gate.py policy/examples/allowed.json
+      - name: Assert the rejected release
+        run: |
+          code=0
+          python3 policy/gate.py policy/examples/denied.json || code=$?
+          test "$code" -eq 1
