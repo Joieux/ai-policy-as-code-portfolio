@@ -1,5 +1,8 @@
 # Policy-as-code: AI production release gate
 
+[![Portfolio checks](https://github.com/Joieux/ai-policy-as-code-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/Joieux/ai-policy-as-code-portfolio/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-155142.svg)](LICENSE)
+
 Scenario: a fictional internal customer support assistant is being promoted to production. The gate makes review requirements executable and reports reasons to the release owner. It is a reference implementation, not a deployment or certification.
 
 ## Visual Preview
@@ -8,10 +11,10 @@ Scenario: a fictional internal customer support assistant is being promoted to p
 
 | Control | Policy requirement | Result on violation |
 |---|---|---|
-| INPUT-01 | Identify the system, production environment, low/high risk tier, evidence reference and boolean control statuses. | Block malformed or incomplete input. |
-| EVAL-01 | Evaluation must pass; a reference is required. | Block, not waivable. |
-| APP-01 | A high-risk release requires human review. | Block, not waivable. |
-| MON-01 | Monitoring must be enabled. Only a low-risk release can have a system-specific risk owner exception with a ticket, issuance and future expiration, no more than seven days. | Block absent a valid exception, report when waived. |
+| `INPUT&#8209;01` | Identify the system, production environment, low/high risk tier, evidence reference and boolean control statuses. | Block malformed or incomplete input. |
+| `EVAL&#8209;01` | Evaluation must pass; a reference is required. | Block, not waivable. |
+| `APP&#8209;01` | A high-risk release requires human review. | Block, not waivable. |
+| `MON&#8209;01` | Monitoring must be enabled. Only a low-risk release can have a system-specific risk owner exception with a ticket, issuance and future expiration, no more than seven days. | Block absent a valid exception, report when waived. |
 
 ## Run from the repository root
 
