@@ -2,73 +2,73 @@
   <defs><style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;} .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;}</style></defs>
   <rect width="1200" height="580" fill="#F6F7F4"/>
   <rect width="1200" height="86" fill="#0F2537"/>
-  <text x="44" y="34" fill="#7DD3C0" font-size="12" font-weight="700" letter-spacing="1.4">PREVENTIVE CONTROL  ·  OPA / REGO v1 + PYTHON</text>
-  <text x="44" y="64" fill="#FFFFFF" font-size="26" font-weight="700">AI Production Release Gate: Sample Decisions</text>
-  <text x="1156" y="52" text-anchor="end" fill="#B4C3CC" font-size="13">sample-decisions/allowed.json &amp; denied.json</text>
+  <text x="44" y="34" fill="#7DD3C0" font-size="13.5" font-weight="700" letter-spacing="1.4">PREVENTIVE CONTROL  ·  OPA / REGO v1 + PYTHON</text>
+  <text x="44" y="64" fill="#FFFFFF" font-size="28" font-weight="700">AI Production Release Gate: Sample Decisions</text>
+  <text x="1156" y="52" text-anchor="end" fill="#B4C3CC" font-size="14.5">sample-decisions/allowed.json &amp; denied.json</text>
 
   <!-- Allowed Card -->
   <rect x="44" y="112" width="540" height="320" rx="12" fill="#FFFFFF" stroke="#B8DCCF" stroke-width="1.5"/>
   <rect x="44" y="112" width="540" height="52" rx="12" fill="#E6F4EF"/>
   <rect x="44" y="150" width="540" height="14" fill="#E6F4EF"/>
-  <text x="70" y="144" fill="#155142" font-size="16" font-weight="700">ALLOWED  ·  Exit Code 0</text>
+  <text x="70" y="144" fill="#155142" font-size="18" font-weight="700">ALLOWED  ·  Exit Code 0</text>
   <rect x="466" y="126" width="94" height="24" rx="12" fill="#155142"/>
-  <text x="513" y="142" fill="#FFFFFF" font-size="11" font-weight="700" text-anchor="middle">GATE PASS</text>
+  <text x="513" y="142" fill="#FFFFFF" font-size="12.5" font-weight="700" text-anchor="middle">GATE PASS</text>
 
-  <text x="70" y="196" fill="#51636C" font-size="11" font-weight="700" letter-spacing="0.8">POLICY EVALUATIONS</text>
+  <text x="70" y="196" fill="#51636C" font-size="12.5" font-weight="700" letter-spacing="0.8">POLICY EVALUATIONS</text>
   <rect x="70" y="212" width="488" height="44" rx="8" fill="#F6FBF9" stroke="#D5EAE2"/>
-  <text x="86" y="239" fill="#155142" font-size="12" font-weight="700" class="mono">INPUT-01</text>
-  <text x="172" y="239" fill="#101E26" font-size="12">Valid system, risk tier &amp; evidence reference</text>
-  <text x="542" y="239" fill="#155142" font-size="11" font-weight="700" text-anchor="end">PASS</text>
+  <text x="86" y="239" fill="#155142" font-size="13.5" font-weight="700" class="mono">INPUT-01</text>
+  <text x="172" y="239" fill="#101E26" font-size="13.5">Valid system, risk tier &amp; evidence reference</text>
+  <text x="542" y="239" fill="#155142" font-size="12.5" font-weight="700" text-anchor="end">PASS</text>
 
   <rect x="70" y="266" width="488" height="44" rx="8" fill="#F6FBF9" stroke="#D5EAE2"/>
-  <text x="86" y="293" fill="#155142" font-size="12" font-weight="700" class="mono">EVAL-01</text>
-  <text x="172" y="293" fill="#101E26" font-size="12">Evaluation passed with reference ID</text>
-  <text x="542" y="293" fill="#155142" font-size="11" font-weight="700" text-anchor="end">PASS</text>
+  <text x="86" y="293" fill="#155142" font-size="13.5" font-weight="700" class="mono">EVAL-01</text>
+  <text x="172" y="293" fill="#101E26" font-size="13.5">Evaluation passed with reference ID</text>
+  <text x="542" y="293" fill="#155142" font-size="12.5" font-weight="700" text-anchor="end">PASS</text>
 
   <rect x="70" y="320" width="488" height="44" rx="8" fill="#F6FBF9" stroke="#D5EAE2"/>
-  <text x="86" y="347" fill="#155142" font-size="12" font-weight="700" class="mono">APP-01</text>
-  <text x="172" y="347" fill="#101E26" font-size="12">Human review approved for high-risk release</text>
-  <text x="542" y="347" fill="#155142" font-size="11" font-weight="700" text-anchor="end">PASS</text>
+  <text x="86" y="347" fill="#155142" font-size="13.5" font-weight="700" class="mono">APP-01</text>
+  <text x="172" y="347" fill="#101E26" font-size="13.5">Human review approved for high-risk release</text>
+  <text x="542" y="347" fill="#155142" font-size="12.5" font-weight="700" text-anchor="end">PASS</text>
 
   <rect x="70" y="374" width="488" height="44" rx="8" fill="#F6FBF9" stroke="#D5EAE2"/>
-  <text x="86" y="401" fill="#155142" font-size="12" font-weight="700" class="mono">MON-01</text>
-  <text x="172" y="401" fill="#101E26" font-size="12">Production monitoring enabled</text>
-  <text x="542" y="401" fill="#155142" font-size="11" font-weight="700" text-anchor="end">PASS</text>
+  <text x="86" y="401" fill="#155142" font-size="13.5" font-weight="700" class="mono">MON-01</text>
+  <text x="172" y="401" fill="#101E26" font-size="13.5">Production monitoring enabled</text>
+  <text x="542" y="401" fill="#155142" font-size="12.5" font-weight="700" text-anchor="end">PASS</text>
 
   <!-- Denied Card -->
   <rect x="616" y="112" width="540" height="320" rx="12" fill="#FFFFFF" stroke="#EBC4C4" stroke-width="1.5"/>
   <rect x="616" y="112" width="540" height="52" rx="12" fill="#FBEAEA"/>
   <rect x="616" y="150" width="540" height="14" fill="#FBEAEA"/>
-  <text x="642" y="144" fill="#A61B1B" font-size="16" font-weight="700">DENIED  ·  Exit Code 1</text>
+  <text x="642" y="144" fill="#A61B1B" font-size="18" font-weight="700">DENIED  ·  Exit Code 1</text>
   <rect x="1030" y="126" width="102" height="24" rx="12" fill="#A61B1B"/>
-  <text x="1081" y="142" fill="#FFFFFF" font-size="11" font-weight="700" text-anchor="middle">BLOCKED</text>
+  <text x="1081" y="142" fill="#FFFFFF" font-size="12.5" font-weight="700" text-anchor="middle">BLOCKED</text>
 
-  <text x="642" y="196" fill="#51636C" font-size="11" font-weight="700" letter-spacing="0.8">DENIAL REASONS (NOT WAIVABLE FOR EVAL/APP)</text>
+  <text x="642" y="196" fill="#51636C" font-size="12.5" font-weight="700" letter-spacing="0.8">DENIAL REASONS (NOT WAIVABLE FOR EVAL/APP)</text>
   <rect x="642" y="212" width="488" height="56" rx="8" fill="#FDF5F5" stroke="#F0D0D0"/>
-  <text x="658" y="236" fill="#A61B1B" font-size="12" font-weight="700" class="mono">APP-01</text>
-  <text x="658" y="255" fill="#3A4C55" font-size="12">High-risk releases require human review.</text>
-  <text x="1114" y="238" fill="#A61B1B" font-size="11" font-weight="700" text-anchor="end">DENY</text>
+  <text x="658" y="236" fill="#A61B1B" font-size="13.5" font-weight="700" class="mono">APP-01</text>
+  <text x="658" y="255" fill="#3A4C55" font-size="13.5">High-risk releases require human review.</text>
+  <text x="1114" y="238" fill="#A61B1B" font-size="12.5" font-weight="700" text-anchor="end">DENY</text>
 
   <rect x="642" y="280" width="488" height="56" rx="8" fill="#FDF5F5" stroke="#F0D0D0"/>
-  <text x="658" y="304" fill="#A61B1B" font-size="12" font-weight="700" class="mono">EVAL-01</text>
-  <text x="658" y="323" fill="#3A4C55" font-size="12">Passing evaluation with an evidence reference is required.</text>
-  <text x="1114" y="306" fill="#A61B1B" font-size="11" font-weight="700" text-anchor="end">DENY</text>
+  <text x="658" y="304" fill="#A61B1B" font-size="13.5" font-weight="700" class="mono">EVAL-01</text>
+  <text x="658" y="323" fill="#3A4C55" font-size="13.5">Passing evaluation with an evidence reference is required.</text>
+  <text x="1114" y="306" fill="#A61B1B" font-size="12.5" font-weight="700" text-anchor="end">DENY</text>
 
   <rect x="642" y="348" width="488" height="56" rx="8" fill="#FDF5F5" stroke="#F0D0D0"/>
-  <text x="658" y="372" fill="#A61B1B" font-size="12" font-weight="700" class="mono">MON-01</text>
-  <text x="658" y="391" fill="#3A4C55" font-size="12">Monitoring must be enabled or have a valid low-risk exception.</text>
-  <text x="1114" y="374" fill="#A61B1B" font-size="11" font-weight="700" text-anchor="end">DENY</text>
+  <text x="658" y="372" fill="#A61B1B" font-size="13.5" font-weight="700" class="mono">MON-01</text>
+  <text x="658" y="391" fill="#3A4C55" font-size="13.5">Monitoring must be enabled or have a valid low-risk exception.</text>
+  <text x="1114" y="374" fill="#A61B1B" font-size="12.5" font-weight="700" text-anchor="end">DENY</text>
 
   <!-- Exit Code Strip -->
   <rect x="44" y="454" width="1112" height="78" rx="10" fill="#FFFFFF" stroke="#D5DDD8" stroke-width="1.2"/>
-  <text x="70" y="482" fill="#51636C" font-size="11" font-weight="700" letter-spacing="0.8">CI GATE CONTRACT  ·  ANY NONZERO EXIT FAILS THE RELEASE PIPELINE</text>
+  <text x="70" y="482" fill="#51636C" font-size="12.5" font-weight="700" letter-spacing="0.8">CI GATE CONTRACT  ·  ANY NONZERO EXIT FAILS THE RELEASE PIPELINE</text>
   <rect x="70" y="494" width="210" height="24" rx="6" fill="#E6F4EF"/>
-  <text x="175" y="510" fill="#155142" font-size="11" font-weight="700" text-anchor="middle" class="mono">exit 0  =  allow</text>
+  <text x="175" y="510" fill="#155142" font-size="12.5" font-weight="700" text-anchor="middle" class="mono">exit 0  =  allow</text>
   <rect x="296" y="494" width="240" height="24" rx="6" fill="#FBEAEA"/>
-  <text x="416" y="510" fill="#A61B1B" font-size="11" font-weight="700" text-anchor="middle" class="mono">exit 1  =  explicit deny</text>
+  <text x="416" y="510" fill="#A61B1B" font-size="12.5" font-weight="700" text-anchor="middle" class="mono">exit 1  =  explicit deny</text>
   <rect x="552" y="494" width="280" height="24" rx="6" fill="#FDF1E6"/>
-  <text x="692" y="510" fill="#9A4E1C" font-size="11" font-weight="700" text-anchor="middle" class="mono">exit 2  =  input / exec error</text>
-  <text x="1130" y="510" fill="#51636C" font-size="11" text-anchor="end">Low-risk MON-01 exception cap: 7 days max</text>
+  <text x="692" y="510" fill="#9A4E1C" font-size="12.5" font-weight="700" text-anchor="middle" class="mono">exit 2  =  input / exec error</text>
+  <text x="1130" y="510" fill="#51636C" font-size="12.5" text-anchor="end">Low-risk MON-01 exception cap: 7 days max</text>
 
-  <text x="44" y="560" fill="#51636C" font-size="11">Synthetic fixture data  ·  Verified in GitHub Actions (ci.yml)  ·  Illustrative mapping: NIST AI RMF 1.0 (MEASURE / MANAGE)</text>
+  <text x="44" y="560" fill="#51636C" font-size="12.5">Synthetic fixture data  ·  Verified in GitHub Actions (ci.yml)  ·  Illustrative mapping: NIST AI RMF 1.0 (MEASURE / MANAGE)</text>
 </svg>
