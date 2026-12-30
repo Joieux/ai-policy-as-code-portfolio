@@ -2,6 +2,10 @@
 
 Scenario: a fictional internal customer support assistant is being promoted to production. The gate makes review requirements executable and reports reasons to the release owner. It is a reference implementation, not a deployment or certification.
 
+## Visual Preview
+
+![AI Production Release Gate sample decisions showing ALLOWED exit 0 and DENIED exit 1](docs/screenshots/gate-preview.svg)
+
 | Control | Policy requirement | Result on violation |
 |---|---|---|
 | INPUT-01 | Identify the system, production environment, low/high risk tier, evidence reference and boolean control statuses. | Block malformed or incomplete input. |
